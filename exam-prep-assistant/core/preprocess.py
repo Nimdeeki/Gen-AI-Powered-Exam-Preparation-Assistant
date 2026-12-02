@@ -1,4 +1,4 @@
-import r
+import re
 import string
 from functools import lru_cache
 
