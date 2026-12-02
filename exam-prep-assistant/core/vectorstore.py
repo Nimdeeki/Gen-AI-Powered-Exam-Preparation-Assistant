@@ -1,4 +1,4 @@
-from functools import lru_cach
+from functools import lru_cache
 
 import numpy as np
 from langchain_community.vectorstores import FAISS
