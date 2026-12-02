@@ -1,4 +1,4 @@
-import r
+import re
 from dataclasses import dataclass
 
 YEAR_RE = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
