@@ -4,7 +4,7 @@ fileWatcherType = "none"
 maxUploadSize = 1000
 
 [browser]
-gatherUsageStats = True
+gatherUsageStats =false
 
 [theme]
 base = "light"
