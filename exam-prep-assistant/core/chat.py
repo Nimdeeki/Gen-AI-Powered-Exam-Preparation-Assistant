@@ -1,4 +1,4 @@
-from collections.abc import Iterator
+from collections.abc import Iterato
 from langchain_community.vectorstores import FAISS
 from langchain_core.documents import Document
 from langchain_core.language_models import BaseChatModel
