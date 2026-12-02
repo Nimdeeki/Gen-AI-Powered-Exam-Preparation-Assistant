@@ -1,4 +1,4 @@
-from collections import Counte
+from collections import Counter
 from dataclasses import dataclass, field
 import numpy as np
 from langchain_community.vectorstores import FAISS
